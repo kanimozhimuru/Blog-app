@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Light mode background */
+.app-background {
+  background-image: url("https://img.magnific.com/free-vector/abstract-blue-light-pipe-speed-zoom-black-background-technology_1142-9980.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 0.5s ease;
+}
+
+/* Dark mode background */
+.dark .app-background {
+  background-image: url("https://img.freepik.com/free-vector/glowing-light-effect-design-blue-background-vector_1017-40514.jpg?semt=ais_hybrid&w=740&q=80");
+}
